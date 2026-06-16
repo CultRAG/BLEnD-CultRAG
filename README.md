@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![SemEval 2026](https://img.shields.io/badge/SemEval-2026-green.svg)](https://semeval.github.io/SemEval2026/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF.svg)](https://www.kaggle.com/)
-[![arXiv](https://img.shields.io/badge/arXiv-2026.xxxxx-b31b1b.svg)](https://arxiv.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2026.2605.02601.svg)](https://arxiv.org/abs/2605.02601)
 
 > RAG hurts cultural QA when parametric accuracy exceeds KB coverage — a controlled study at N=47,014.
 
